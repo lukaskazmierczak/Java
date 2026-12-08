@@ -31,10 +31,16 @@ The projects document my progression through Java programming concepts, from fou
 " />
 >Extended Java's GridWorld Bug class to implement a custom spiral movement algorithm. Demonstrates inheritance, method overriding, state management, conditional logic, and >iterative pattern generation.<br>
 <br>
+
 CodeWizardsHQ - Java I & Java II
 ><br>
+
 -Emoji Battle - A simulated battle between a wizard and a demon, where each take turns, over 3 rounds, dealing damage <br>
+(https://github.com/lukaskazmierczak/Java_AP_CS_A/blob/main/CodeWizards_Projects/EmojiBattle.java)
+
 -Rock, Paper, Sissors projects - Simulated game where a user can input a choice and compete with a robot <br>
+(https://github.com/lukaskazmierczak/Java_AP_CS_A/blob/main/CodeWizards_Projects/RockPaperSiccors.java)
+<br>
 
 **Technologies** <br>
 Language: Java <br>
