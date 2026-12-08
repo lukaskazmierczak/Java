@@ -1,7 +1,7 @@
 # Java Programming #
 
 
-## AP Computer Science A##
+## AP Computer Science A ##
 <br>
 **Overview** <br>
 This repository contains a collection of Java programming assignments and projects I completed independently during AP Computer Science A (2025–2026).
