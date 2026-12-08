@@ -26,7 +26,7 @@ abstract class Character {
     }
 
     public void sustainDamage(int damage) {
-        System.out.println(this.getClass() + " sustaining damage: " + damage);
+        System.out.println(this.getClass().getSimpleName() + " sustaining damage: " + damage);
         this.currentHealth -= damage;
     }
 
@@ -44,7 +44,7 @@ class Wizard extends Character implements Describable {
     }
 
     public void printDescription() {
-        System.out.println("Character: -- Wizard -- &#129497;");
+        System.out.println("Character: -- Wizard -- 🧙");
     }
 
     public int attack() {
@@ -60,7 +60,7 @@ class Demon extends Character implements Describable {
     }
 
     public void printDescription() {
-        System.out.println("Character: -- Demon -- &#128520;");
+        System.out.println("Character: -- Demon -- 😈");
     }
 
     public int attack() {
@@ -112,10 +112,10 @@ class ScoreBoard implements Describable{
     }
     public void printSeries(){
         if (c1Wins > c2Wins){
-            System.out.println(this.character1.getClass() + " wins the series!");
+            System.out.println(this.character1.getClass().getSimpleName() + " wins the series!");
         }
         else{
-            System.out.println(this.character2.getClass() + " wins the series!");
+            System.out.println(this.character2.getClass().getSimpleName() + " wins the series!");
         }
     }
 }
@@ -124,7 +124,7 @@ public class Main {
     public static void main(String[] args) {
         Wizard wizard = new Wizard(100, 10);
         Demon demon = new Demon(50, 20);
-        Location fightLocation = new Location("Ireland", "&#127470;&#127466;");
+        Location fightLocation = new Location("Ireland", "🇮🇪");
         ScoreBoard scoreBoard = new ScoreBoard(wizard, demon);
         
         System.out.println("Are you ready for an Emoji Battle?");
@@ -171,15 +171,15 @@ public class Main {
 
     public static void printCharacterInfo(Character character) {
         System.out.println("\n########### CHARACTER INFO ###########\n");
-        System.out.println("Character: " + character.getClass());
+        System.out.println("Character: " + character.getClass().getSimpleName());
         System.out.println("Health: " + character.getCurrentHealth());
         System.out.println("\n######################################\n");
     }
 
     public static void printWinnerInfo(Character winner, int round) {
         System.out.println("\n########### WINNER INFO #############\n");
-        System.out.println(winner.getClass() + " is the winner!");
-        System.out.println(winner.getClass() + "Wins Round " + round);
+        System.out.println(winner.getClass().getSimpleName() + " is the winner!");
+        System.out.println(winner.getClass().getSimpleName() + " wins Round " + round);
         System.out.println("\n#####################################\n");
     }
 }
