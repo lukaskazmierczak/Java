@@ -17,25 +17,13 @@ This repository contains a collection of Java programming assignments and projec
 >Java I project. Simulates a best-of-5 match between two computer players, adding tiebreaker rounds until one player leads. Demonstrates breaking a program into static methods, random selection from an array, conditional logic to decide each round, and loop-based score tracking.<br>
 >[Run demo](https://lukaskazmierczak.github.io/run/rock-paper-scissors-java.html): no typing needed<br>
 >
->**Sample output:**
->```text
->Player 1 choice: Paper
->Player 2 choice: Rock
->Player 1 wins!
->```
+><img src="images/java-rock-paper-scissors.png" width="420" alt="Sample output of Rock, Paper, Scissors"><br>
 
 >[Emoji Battle — Object-Oriented Battle Simulation](https://github.com/lukaskazmierczak/Java/blob/main/CodeWizards_Projects/EmojiBattle.java)<br>
 >Java II project. A turn-based battle between a wizard and a demon over 3 rounds, where a random coin flip decides who attacks each turn and a scoreboard tracks the series. Demonstrates object-oriented design: an abstract `Character` class with encapsulated health and attack values, `Wizard` and `Demon` subclasses that override `attack()`, a shared `Describable` interface used polymorphically, and a `ScoreBoard` class built from character objects.<br>
 >[Run demo](https://lukaskazmierczak.github.io/run/emoji-battle.html): no typing needed<br>
 >
->**Sample output:**
->```text
->Character: -- Wizard -- 🧙
->Character: -- Demon -- 😈
->Location: -- Ireland -- 🇮🇪
->Round 1:
->Demon is attacking!
->```
+><img src="images/java-emoji-battle.png" width="420" alt="Sample output of Emoji Battle"><br>
 
 ### AP Computer Science A ###
 -Chapters 1–3: Introductory Java programming exercises <br>
@@ -47,14 +35,7 @@ This repository contains a collection of Java programming assignments and projec
 >Implemented an iterative algorithm to construct an odd-order magic square using a two-dimensional Java array. Demonstrates algorithmic problem-solving through coordinate tracking, conditional logic, boundary handling, and nested data structures. If the input is not a positive odd number, the program asks again.<br>
 >[Run demo](https://lukaskazmierczak.github.io/run/magic-square.html): type an odd number such as 5<br>
 >
->**Sample output:**
->```text
->Give an odd integer:
->3
->8 1 6
->3 5 7
->4 9 2
->```
+><img src="images/java-magic-square.png" width="420" alt="Sample output of the Magic Square generator"><br>
 
 -Chapter 10: Recursion and Algorithms <br>
 
@@ -62,15 +43,7 @@ This repository contains a collection of Java programming assignments and projec
 >Implemented a recursive flood-fill algorithm in Java to identify and modify connected regions within a two-dimensional array. Demonstrates recursive problem-solving, grid traversal, boundary checking, and conditional logic. The output labels the grid before and after the fill. <br>
 >[Run demo](https://lukaskazmierczak.github.io/run/flood-fill.html): no typing needed<br>
 >
->**Sample output:**
->```text
->Before:
->rbbbbbrbggr
->bgrgbbbbbgr
->After flood fill from row 0, column 1 (connected 'b' cells become 't'):
->rtttttrtggr
->bgrgtttttgr
->```
+><img src="images/java-flood-fill.png" width="650" alt="Sample output of the recursive flood fill"><br>
 <br>
 
 -Chapter 13: Object-Oriented Programming and Inheritance <br>
