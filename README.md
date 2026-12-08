@@ -31,13 +31,13 @@ This repository contains a collection of Java programming assignments and projec
 
 >[**Prime Factorization & GCD**](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch4/PrimeFactorization_Kazmierczak.java)<br>
 >Factors any whole number into primes in exponent form (for example 360 = 2^3 * 3^2 * 5^1) and finds the greatest common divisor of two numbers with the Euclidean algorithm. Connects number theory to the foundations of cryptography, such as RSA encryption.<br>
->[Run demo](https://lukaskazmierczak.github.io/run/prime-factorization-gcd.html) · [Prime factorization code](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch4/PrimeFactorization_Kazmierczak.java) · [GCD code](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch4/GCD_Kazmierczak.java)<br>
+>[Run demo](https://lukaskazmierczak.github.io/run/prime-factorization-gcd.html) · View code: [Prime factorization](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch4/PrimeFactorization_Kazmierczak.java) · [GCD](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch4/GCD_Kazmierczak.java)<br>
 >
 ><img src="images/java-prime-factorization.png" width="400" alt="Sample output of the prime factorization program"><br>
 
 >[**Coin Toss & Dice Simulations**](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch6/RollingDice_Kazmierczak.java)<br>
 >Simulates coin flips and dice rolls with random numbers and tallies the outcomes, showing classical randomness and how probability distributions take shape over many trials.<br>
->[Run demo](https://lukaskazmierczak.github.io/run/coin-toss-dice.html) · [Dice code](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch6/RollingDice_Kazmierczak.java) · [Coin toss code](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch5/section01/coinTossSimulator)<br>
+>[Run demo](https://lukaskazmierczak.github.io/run/coin-toss-dice.html) · View code: [Dice](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch6/RollingDice_Kazmierczak.java) · [Coin toss](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch5/section01/coinTossSimulator)<br>
 >
 ><img src="images/java-rolling-dice.png" width="400" alt="Sample output of the dice simulation"><br>
 
