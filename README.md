@@ -1,5 +1,6 @@
 # Java Programming #
 
+
 ## AP Computer Science A##
 <br>
 **Overview** <br>
@@ -30,7 +31,7 @@ The projects document my progression through Java programming concepts, from fou
 ><img align="left" width="90" height="81.25" alt="SpiralBug_fast" src="https://github.com/user-attachments/assets/c77897e2-921d-4fca-b2b2-46725ea3665d" />
 >Extended Java's GridWorld Bug class to implement a custom spiral movement algorithm. Demonstrates inheritance, method overriding, state management, conditional logic, and >iterative pattern generation.<br>
 
-##CodeWizardsHQ - Java I & Java II## 
+## CodeWizardsHQ - Java I & Java II ## 
 ><br>
 
 -Emoji Battle - A simulated battle between a wizard and a demon, where each take turns, over 3 rounds, dealing damage <br>
