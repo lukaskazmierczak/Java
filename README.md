@@ -9,10 +9,9 @@ This repository contains a collection of Java programming assignments and projec
 
 ### CodeWizardsHQ - Java I & Java II ### 
 -Emoji Battle - A simulated battle between a wizard and a demon, where each take turns, over 3 rounds, dealing damage <br>
-(https://github.com/lukaskazmierczak/Java_AP_CS_A/blob/main/CodeWizards_Projects/EmojiBattle.java)
+(https://github.com/lukaskazmierczak/Java_AP_CS_A/blob/main/CodeWizards_Projects/EmojiBattle.java) <br>
 -Rock, Paper, Sissors projects - Simulated game where a user can input a choice and compete with a robot <br>
-(https://github.com/lukaskazmierczak/Java_AP_CS_A/blob/main/CodeWizards_Projects/RockPaperSiccors.java)
-<br>
+(https://github.com/lukaskazmierczak/Java_AP_CS_A/blob/main/CodeWizards_Projects/RockPaperSiccors.java) <br>
 
 ### AP Computer Science A ###
 -Chapters 1–3: Introductory Java programming exercises <br>
