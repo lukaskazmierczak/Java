@@ -8,10 +8,8 @@ This repository contains a collection of Java programming assignments and projec
 
 
 ### CodeWizardsHQ - Java I & Java II ### 
-<br>
 -Emoji Battle - A simulated battle between a wizard and a demon, where each take turns, over 3 rounds, dealing damage <br>
 (https://github.com/lukaskazmierczak/Java_AP_CS_A/blob/main/CodeWizards_Projects/EmojiBattle.java)
-
 -Rock, Paper, Sissors projects - Simulated game where a user can input a choice and compete with a robot <br>
 (https://github.com/lukaskazmierczak/Java_AP_CS_A/blob/main/CodeWizards_Projects/RockPaperSiccors.java)
 <br>
@@ -38,6 +36,7 @@ This repository contains a collection of Java programming assignments and projec
 >[Spiral Bug — Object-Oriented Movement Algorithm](https://github.com/lukaskazmierczak/Java_AP_CS_A/blob/main/src/assignments/ch13/SpiralBug.java)
 ><img align="left" width="90" height="81.25" alt="SpiralBug_fast" src="https://github.com/user-attachments/assets/c77897e2-921d-4fca-b2b2-46725ea3665d" />
 >Extended Java's GridWorld Bug class to implement a custom spiral movement algorithm. Demonstrates inheritance, method overriding, state management, conditional logic, and >iterative pattern generation.<br>
+
 
 **Technologies** <br>
 Language: Java <br>
