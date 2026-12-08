@@ -21,9 +21,11 @@ public class Recursion2D_Kazmierczak {
                 { 'b', 'g', 'g', 'g', 'g', 'b', 'r', 'r', 'g', 'g', 'b'},
                 { 'r', 'b', 'g', 'r', 'b', 'b', 'r', 'g', 'g', 'b', 'b'},
                 { 'g', 'b', 'b', 'r', 'r', 'r', 'r', 'g', 'g', 'b', 'b'} };
+        System.out.println("Before:");
         printPic(pic);
         System.out.println();
         fill(pic,0, 1, 'b', 't');
+        System.out.println("After flood fill from row 0, column 1 (connected 'b' cells become 't'):");
         printPic(pic);
         System.out.println();
     }
