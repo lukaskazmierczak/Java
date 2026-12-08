@@ -10,8 +10,19 @@ public class MagicSquare_Kazmierczak {
     private static Scanner keyboard = new Scanner(System.in);
 
     public static void main(String[] args) {
-        System.out.println("Give an odd integer: ");
-        int n = keyboard.nextInt();
+        int n = 0;
+        while (true) {
+            System.out.println("Give an odd integer: ");
+            if (keyboard.hasNextInt()) {
+                n = keyboard.nextInt();
+                if (n > 0 && n % 2 == 1) {
+                    break;
+                }
+            } else {
+                keyboard.next(); // skip input that is not a number
+            }
+            System.out.println("Please enter a positive odd number (for example 3, 5 or 7).");
+        }
         int[][] ms = new int[n][n];
         ms[0][n/2] = 1;
         int count = 2;
