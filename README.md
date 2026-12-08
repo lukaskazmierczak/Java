@@ -11,12 +11,12 @@ This repository contains a collection of Java programming assignments and projec
 
 ### CodeWizardsHQ - Java I & Java II (summer 2025) ###
 
->[Rock, Paper, Scissors — Best-of-5 Simulation (Java I)](https://github.com/lukaskazmierczak/Java/blob/main/CodeWizards_Projects/RockPaperScissors.java)<br>
->Simulates a best-of-5 match between two computer players, adding tiebreaker rounds until one player leads. Demonstrates breaking a program into static methods, random selection from an array, conditional logic to decide each round, and loop-based score tracking.<br>
+>[Rock, Paper, Scissors — Best-of-5 Simulation](https://github.com/lukaskazmierczak/Java/blob/main/CodeWizards_Projects/RockPaperScissors.java)<br>
+>Java I project. Simulates a best-of-5 match between two computer players, adding tiebreaker rounds until one player leads. Demonstrates breaking a program into static methods, random selection from an array, conditional logic to decide each round, and loop-based score tracking.<br>
 >[▶ Run it](https://lukaskazmierczak.github.io/run/rock-paper-scissors-java.html): no typing needed<br>
 
->[Emoji Battle — Object-Oriented Battle Simulation (Java II)](https://github.com/lukaskazmierczak/Java/blob/main/CodeWizards_Projects/EmojiBattle.java)<br>
->A turn-based battle between a wizard and a demon over 3 rounds, where a random coin flip decides who attacks each turn and a scoreboard tracks the series. Demonstrates object-oriented design: an abstract `Character` class with encapsulated health and attack values, `Wizard` and `Demon` subclasses that override `attack()`, a shared `Describable` interface used polymorphically, and a `ScoreBoard` class built from character objects.<br>
+>[Emoji Battle — Object-Oriented Battle Simulation](https://github.com/lukaskazmierczak/Java/blob/main/CodeWizards_Projects/EmojiBattle.java)<br>
+>Java II project. A turn-based battle between a wizard and a demon over 3 rounds, where a random coin flip decides who attacks each turn and a scoreboard tracks the series. Demonstrates object-oriented design: an abstract `Character` class with encapsulated health and attack values, `Wizard` and `Demon` subclasses that override `attack()`, a shared `Describable` interface used polymorphically, and a `ScoreBoard` class built from character objects.<br>
 >[▶ Run it](https://lukaskazmierczak.github.io/run/emoji-battle.html): no typing needed<br>
 
 ### AP Computer Science A ###
