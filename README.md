@@ -22,14 +22,12 @@ This repository contains a collection of Java programming assignments and projec
 -Chapter 9: Two-Dimensional Arrays and Matrix Algorithms. <br>
 
 >[Magic Square Generation Algorithm](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch9/MagicSquare_Kazmierczak.java)
-><img align="left" width="90" height="81.25" alt="lukas_java_magic_square" src="https://github.com/user-attachments/assets/6b805f9d-3633-4760-b575-f8c21abefc9c" />
 >Implemented an iterative algorithm to construct an odd-order magic square using a two-dimensional Java array. Demonstrates algorithmic problem-solving through coordinate tracking, conditional logic, boundary handling, and nested data structures. If the input is not a positive odd number, the program asks again.<br>
 >[▶ Run it](https://lukaskazmierczak.github.io/run/magic-square.html): type an odd number such as 5<br>
 
 -Chapter 10: Recursion and Algorithms <br>
 
 >[Recursive Flood Fill — 2D Grid Algorithm](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch10/Recursion2D_Kazmierczak.java)
-><img align="left" width="90" height="91.25" alt="lukas_java_recursive_flood_fill_updated" src="https://github.com/user-attachments/assets/8566279c-af25-4baa-8302-ba517e8bf148" />
 >Implemented a recursive flood-fill algorithm in Java to identify and modify connected regions within a two-dimensional array. Demonstrates recursive problem-solving, grid traversal, boundary checking, and conditional logic. The output labels the grid before and after the fill. <br>
 >[▶ Run it](https://lukaskazmierczak.github.io/run/flood-fill.html): no typing needed<br>
 <br>
