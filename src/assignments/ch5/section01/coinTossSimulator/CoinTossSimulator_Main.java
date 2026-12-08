@@ -15,7 +15,7 @@ public class CoinTossSimulator_Main {
 
         int numOfTimes;
 
-        System.out.print("How many times would you liek to flip a coin? ");
+        System.out.print("How many times would you like to flip a coin? ");
         numOfTimes = keyboard.nextInt();
 
         for (int i = 0; i < numOfTimes; i++) {
@@ -38,6 +38,5 @@ public class CoinTossSimulator_Main {
 
         System.out.println("Number of Heads: " + headCount);
         System.out.println("Number of Tails: " + tailCount);
-        System.out.println(cts);
     }
 }
