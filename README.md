@@ -6,7 +6,8 @@ This repository contains a collection of Java programming assignments and projec
 
 **Browse Java Assignments & Programming Highlights** <br>
 
-## CodeWizardsHQ - Java I & Java II ## 
+
+### CodeWizardsHQ - Java I & Java II ### 
 <br>
 -Emoji Battle - A simulated battle between a wizard and a demon, where each take turns, over 3 rounds, dealing damage <br>
 (https://github.com/lukaskazmierczak/Java_AP_CS_A/blob/main/CodeWizards_Projects/EmojiBattle.java)
@@ -15,7 +16,7 @@ This repository contains a collection of Java programming assignments and projec
 (https://github.com/lukaskazmierczak/Java_AP_CS_A/blob/main/CodeWizards_Projects/RockPaperSiccors.java)
 <br>
 
-## AP Computer Science A ##
+### AP Computer Science A ###
 -Chapters 1–3: Introductory Java programming exercises <br>
 -Chapters 4–7: Intermediate programming assignments and projects <br>
 -Chapter 8: Sorting algorithms <br>
