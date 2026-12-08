@@ -1,14 +1,21 @@
 # Java Programming #
 
-
-## AP Computer Science A ##
 <br>
 **Overview** <br>
-This repository contains a collection of Java programming assignments and projects I completed independently during AP Computer Science A (2025–2026).
-The projects document my progression through Java programming concepts, from foundational programming exercises to more advanced algorithms and problem-solving applications.
+This repository contains a collection of Java programming assignments and projects I completed independently during AP Computer Science A (2025–2026) as well as in CodeWizardsHQ classes teh summer of 2025, where I began learning Java. The projects document my progression through Java programming concepts, from foundational programming exercises to more advanced algorithms and problem-solving applications.
 
 **Browse Java Assignments & Programming Highlights** <br>
 
+## CodeWizardsHQ - Java I & Java II ## 
+<br>
+-Emoji Battle - A simulated battle between a wizard and a demon, where each take turns, over 3 rounds, dealing damage <br>
+(https://github.com/lukaskazmierczak/Java_AP_CS_A/blob/main/CodeWizards_Projects/EmojiBattle.java)
+
+-Rock, Paper, Sissors projects - Simulated game where a user can input a choice and compete with a robot <br>
+(https://github.com/lukaskazmierczak/Java_AP_CS_A/blob/main/CodeWizards_Projects/RockPaperSiccors.java)
+<br>
+
+## AP Computer Science A ##
 -Chapters 1–3: Introductory Java programming exercises <br>
 -Chapters 4–7: Intermediate programming assignments and projects <br>
 -Chapter 8: Sorting algorithms <br>
@@ -30,15 +37,6 @@ The projects document my progression through Java programming concepts, from fou
 >[Spiral Bug — Object-Oriented Movement Algorithm](https://github.com/lukaskazmierczak/Java_AP_CS_A/blob/main/src/assignments/ch13/SpiralBug.java)
 ><img align="left" width="90" height="81.25" alt="SpiralBug_fast" src="https://github.com/user-attachments/assets/c77897e2-921d-4fca-b2b2-46725ea3665d" />
 >Extended Java's GridWorld Bug class to implement a custom spiral movement algorithm. Demonstrates inheritance, method overriding, state management, conditional logic, and >iterative pattern generation.<br>
-
-## CodeWizardsHQ - Java I & Java II ## 
-
--Emoji Battle - A simulated battle between a wizard and a demon, where each take turns, over 3 rounds, dealing damage <br>
-(https://github.com/lukaskazmierczak/Java_AP_CS_A/blob/main/CodeWizards_Projects/EmojiBattle.java)
-
--Rock, Paper, Sissors projects - Simulated game where a user can input a choice and compete with a robot <br>
-(https://github.com/lukaskazmierczak/Java_AP_CS_A/blob/main/CodeWizards_Projects/RockPaperSiccors.java)
-<br>
 
 **Technologies** <br>
 Language: Java <br>
