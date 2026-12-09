@@ -1,4 +1,4 @@
-public class RPSGame {
+public class RockPaperScissors {
     public static void main(String[] args) {
         int player1Wins = 0;
         int player2Wins = 0;
