@@ -21,7 +21,7 @@ This repository contains a collection of Java programming assignments and projec
 >[**Die Simulator**](https://github.com/lukaskazmierczak/Java/tree/main/src/assignments/ch5/section01/dieSimulator)<br>
 >*AP Computer Science A · Chapter 5 · Nov 2025*<br>
 >A `Die` class with any number of sides rolls until it lands on 2 three times in a row, then reports the total rolls and how many 2s came up, which can be compared with the one-in-six expected from a fair die. Demonstrates classes, constructors, random numbers, and loop conditions.<br>
->View code: [Die class](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch5/section01/dieSimulator/Die.java) · [Simulation](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch5/section01/dieSimulator/Die_Main1.java)<br>
+>[Run demo](https://lukaskazmierczak.github.io/run/die-simulator.html) · View code: [Die class](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch5/section01/dieSimulator/Die.java) · [Simulation](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch5/section01/dieSimulator/Die_Main1.java) · No typing needed<br>
 >
 ><img src="images/java-die-simulator.png" width="400" alt="Sample output of the die simulator"><br>
 
