@@ -4,33 +4,33 @@
 
 <br>
 **Overview** <br>
-This repo has the Java assignments and projects I did on my own for AP Computer Science A (2025–2026) and in CodeWizardsHQ classes in summer 2025, which is when I started learning Java. I grouped the highlights by the skills they build for my quantum key distribution research: probability and simulation, algorithms and number theory, and general programming.
+This repo has the Java assignments and projects I did on my own for AP Computer Science A (2025–2026) and in CodeWizardsHQ classes in summer 2025, which is when I started learning Java. I grouped the highlights by the skills they build for my quantum key distribution research, which are probability and simulation, algorithms and number theory, and general programming.
 
 ▶ A lot of these programs run right in your browser. Look for the **Run demo** links below, or check out my [portfolio site](https://lukaskazmierczak.github.io).
 
 ## Probability & Simulation ##
-*Quantum measurements are random, so I need to know how to simulate randomness and check the results against what probability predicts.*
+*Quantum measurements are random so I need to be able to simulate randomness and check if the results match what probability predicts.*
 
 >[**Coin Toss & Dice Simulations**](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch6/RollingDice_Kazmierczak.java)<br>
 >*AP Computer Science A · Chapters 5–6 · Nov – Dec 2025*<br>
->Three short simulations: rolling dice and counting every total, flipping a coin and counting heads and tails, and rolling a `Die` object until it lands on 2 three times in a row. They show how results even out over lots of trials, and how long it can take for a rare streak to happen.<br>
->[Run demo](https://lukaskazmierczak.github.io/run/coin-toss-dice.html) · View code: [Dice](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch6/RollingDice_Kazmierczak.java) · [Coin toss](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch5/section01/coinTossSimulator) · [Die simulator](https://github.com/lukaskazmierczak/Java/tree/main/src/assignments/ch5/section01/dieSimulator)<br>
+>Three short simulations. One rolls dice and counts every total, one flips a coin and counts heads and tails, and one rolls a `Die` object until it lands on 2 three times in a row. They show how results even out over lots of trials, and how long it can take for a rare streak to happen.<br>
+>[Run demo](https://lukaskazmierczak.github.io/run/coin-toss-dice.html) · View code for [Dice](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch6/RollingDice_Kazmierczak.java) · [Coin toss](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch5/section01/coinTossSimulator) · [Die simulator](https://github.com/lukaskazmierczak/Java/tree/main/src/assignments/ch5/section01/dieSimulator)<br>
 >
 ><img src="images/java-rolling-dice.png" width="400" alt="Sample output of the dice simulation"><br>
 
 ## Algorithms & Number Theory ##
-*How step-by-step procedures work and how fast they run, plus the number theory behind the encryption that quantum key distribution is meant to improve on.*
+*Quantum computers could break a lot of todays encryption. That's why I've been working on algorithms and the number theory that encryption is built on.*
 
 >[**Prime Factorization & GCD**](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch4/PrimeFactorization_Kazmierczak.java)<br>
 >*AP Computer Science A · Chapter 4 · Oct 2025*<br>
 >Breaks any whole number into its prime factors in exponent form (for example 360 = 2^3 * 3^2 * 5^1) and finds the greatest common divisor of two numbers using the Euclidean algorithm. This is the same number theory that encryption like RSA is built on.<br>
->[Run demo](https://lukaskazmierczak.github.io/run/prime-factorization-gcd.html) · View code: [Prime factorization](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch4/PrimeFactorization_Kazmierczak.java) · [GCD](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch4/GCD_Kazmierczak.java)<br>
+>[Run demo](https://lukaskazmierczak.github.io/run/prime-factorization-gcd.html) · View code for [Prime factorization](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch4/PrimeFactorization_Kazmierczak.java) · [GCD](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch4/GCD_Kazmierczak.java)<br>
 >
 ><img src="images/java-prime-factorization.png" width="400" alt="Sample output of the prime factorization program"><br>
 
 >[**Hailstone Sequence**](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch4/Hailstone_Kazmierczak.java)<br>
 >*AP Computer Science A · Chapter 4 · Oct 2025*<br>
->Follows the hailstone (Collatz) rule: halve even numbers, and triple odd numbers and add one. It keeps going until the number gets to 1, then tells you how many steps it took. The Collatz conjecture says every starting number gets to 1, but no one has proven it, so this program tests an open math problem with real numbers. If you type a number that isn't positive, it asks again.<br>
+>Follows the hailstone (Collatz) rule, where you halve even numbers and triple odd numbers and add one. It keeps going until the number gets to 1, then tells you how many steps it took. The Collatz conjecture says every starting number gets to 1, but no one has proven it, so this program tests an open math problem with real numbers. If you type a number that isn't positive, it asks again.<br>
 >[Run demo](https://lukaskazmierczak.github.io/run/hailstone.html) · [View code](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch4/Hailstone_Kazmierczak.java) · Type a starting number such as 27, then 1 to show each step or 2 to hide them<br>
 >
 ><img src="images/java-hailstone.png" width="400" alt="Sample output of the hailstone sequence program"><br>
@@ -49,7 +49,7 @@ This repo has the Java assignments and projects I did on my own for AP Computer 
 >
 ><img src="images/java-magic-square.png" width="400" alt="Sample output of the Magic Square generator"><br>
 
->[**Recursive Flood Fill — 2D Grid Algorithm**](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch10/Recursion2D_Kazmierczak.java)<br>
+>[**Recursive Flood Fill (2D Grid Algorithm)**](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch10/Recursion2D_Kazmierczak.java)<br>
 >*AP Computer Science A · Chapter 10 · Mar 2026*<br>
 >Uses recursion to find a connected area of a 2D grid and fill it in, checking the edges of the grid as it goes. The output shows the grid before and after the fill.<br>
 >[Run demo](https://lukaskazmierczak.github.io/run/flood-fill.html) · [View code](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch10/Recursion2D_Kazmierczak.java) · No typing needed<br>
@@ -57,23 +57,23 @@ This repo has the Java assignments and projects I did on my own for AP Computer 
 ><img src="images/java-flood-fill.png" width="400" alt="Sample output of the recursive flood fill"><br>
 
 ## General Programming Foundations ##
-*Planning a program, organizing it with classes and testing it, so my research code actually works.*
+*Research code has to actually work, and its the basics like planning a program, using classes and testing that make that happen.*
 
->[**Rock, Paper, Scissors — Best-of-5 Simulation**](https://github.com/lukaskazmierczak/Java/blob/main/CodeWizards_Projects/RockPaperScissors.java)<br>
+>[**Rock, Paper, Scissors (Best-of-5 Simulation)**](https://github.com/lukaskazmierczak/Java/blob/main/CodeWizards_Projects/RockPaperScissors.java)<br>
 >*CodeWizardsHQ · Java I · Jun 2025*<br>
 >Two computer players play a best-of-5 match, with tiebreaker rounds until someone is ahead. I split the program into methods, picked moves at random from an array, and used loops and if-statements to decide each round and keep score.<br>
 >[Run demo](https://lukaskazmierczak.github.io/run/rock-paper-scissors-java.html) · [View code](https://github.com/lukaskazmierczak/Java/blob/main/CodeWizards_Projects/RockPaperScissors.java) · No typing needed<br>
 >
 ><img src="images/java-rock-paper-scissors.png" width="400" alt="Sample output of Rock, Paper, Scissors"><br>
 
->[**Emoji Battle — Object-Oriented Battle Simulation**](https://github.com/lukaskazmierczak/Java/blob/main/CodeWizards_Projects/EmojiBattle.java)<br>
+>[**Emoji Battle (Object-Oriented Battle Simulation)**](https://github.com/lukaskazmierczak/Java/blob/main/CodeWizards_Projects/EmojiBattle.java)<br>
 >*CodeWizardsHQ · Java II · Jul 2025*<br>
->A wizard and a demon battle for 3 rounds, with a random coin flip deciding who attacks each turn and a scoreboard keeping track. I used object-oriented design: an abstract `Character` class that keeps health and attack values private, `Wizard` and `Demon` subclasses that override `attack()`, a shared `Describable` interface, and a `ScoreBoard` class made from character objects.<br>
+>A wizard and a demon battle for 3 rounds, with a random coin flip deciding who attacks each turn and a scoreboard keeping track. I used object-oriented design, with an abstract `Character` class that keeps health and attack values private, `Wizard` and `Demon` subclasses that override `attack()`, a shared `Describable` interface, and a `ScoreBoard` class made from character objects.<br>
 >[Run demo](https://lukaskazmierczak.github.io/run/emoji-battle.html) · [View code](https://github.com/lukaskazmierczak/Java/blob/main/CodeWizards_Projects/EmojiBattle.java) · No typing needed<br>
 >
 ><img src="images/java-emoji-battle.png" width="400" alt="Sample output of Emoji Battle"><br>
 
->[**Spiral Bug — Object-Oriented Movement Algorithm**](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch13/SpiralBug.java)<br>
+>[**Spiral Bug (Object-Oriented Movement Algorithm)**](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch13/SpiralBug.java)<br>
 >*AP Computer Science A · Chapter 13 · Mar 2026*<br>
 ><img align="left" width="90" height="81.25" alt="SpiralBug_fast" src="https://github.com/user-attachments/assets/c77897e2-921d-4fca-b2b2-46725ea3665d" />
 >I extended GridWorld's Bug class so the bug moves in a growing spiral. It uses inheritance, method overriding and keeping track of the bug's state to make the pattern.<br>
@@ -81,10 +81,8 @@ This repo has the Java assignments and projects I did on my own for AP Computer 
 <br>
 
 **Courses** <br>
-CodeWizardsHQ: Java I & Java II (summer 2025) <br>
-AP Computer Science A (2025–2026): Chapters 1–13, from intro exercises to classes, arrays, sorting, 2D arrays, recursion and inheritance. All my coursework is in [src/assignments](https://github.com/lukaskazmierczak/Java/tree/main/src/assignments). <br>
+CodeWizardsHQ Java I & Java II (summer 2025) <br>
+AP Computer Science A (2025–2026), Chapters 1–13, from intro exercises to classes, arrays, sorting, 2D arrays, recursion and inheritance. All my coursework is in [src/assignments](https://github.com/lukaskazmierczak/Java/tree/main/src/assignments). <br>
 
 **Technologies** <br>
-Language: Java <br>
-Development environment: IntelliJ IDEA <br>
-Online demos: OnlineGDB <br>
+I wrote everything in Java using IntelliJ IDEA, and the online demos run on OnlineGDB. <br>
