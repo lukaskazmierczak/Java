@@ -56,7 +56,7 @@ This repo has the Java assignments and projects I did on my own for AP Computer 
 >
 ><img src="images/java-flood-fill.png" width="400" alt="Sample output of the recursive flood fill"><br>
 
-## General Programming Foundations ##
+## Coding Foundations ##
 *Research code has to actually work, and it's the basics like planning a program, using classes and testing that make that happen.*
 
 >[**Rock, Paper, Scissors (Best-of-5 Simulation)**](https://github.com/lukaskazmierczak/Java/blob/main/CodeWizards_Projects/RockPaperScissors.java)<br>
