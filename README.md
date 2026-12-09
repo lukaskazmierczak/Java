@@ -21,10 +21,10 @@ This repo has the Java assignments and projects I did on my own for AP Computer 
 ## Algorithms & Number Theory ##
 *Quantum computers could break a lot of today's encryption. That's why I've been working on algorithms and the number theory that encryption is built on.*
 
->[**Prime Factorization & GCD**](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch4/PrimeFactorization_Kazmierczak.java)<br>
+>[**Number Theory (Primes, GCD, Perfect Numbers & Pythagorean Triples)**](https://github.com/lukaskazmierczak/Java/tree/main/src/assignments/ch4)<br>
 >*AP Computer Science A · Chapter 4 · Oct 2025*<br>
->Breaks any whole number into its prime factors in exponent form (for example 360 = 2^3 * 3^2 * 5^1) and finds the greatest common divisor of two numbers using the Euclidean algorithm. This is the same number theory that encryption like RSA is built on.<br>
->[Run demo](https://lukaskazmierczak.github.io/run/prime-factorization-gcd.html) · View code for [Prime factorization](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch4/PrimeFactorization_Kazmierczak.java) · [GCD](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch4/GCD_Kazmierczak.java)<br>
+>Four short programs about whole numbers. One breaks any number into its prime factors in exponent form (like 360 = 2^3 * 3^2 * 5^1), one finds the greatest common divisor of two numbers with the Euclidean algorithm, one finds the biggest prime and perfect number up to a number you pick, and one lists every Pythagorean triple with both legs up to 100. This is the same kind of number theory that encryption like RSA is built on.<br>
+>[Run demo](https://lukaskazmierczak.github.io/run/prime-factorization-gcd.html) · View code for [Prime factorization](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch4/PrimeFactorization_Kazmierczak.java) · [GCD](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch4/GCD_Kazmierczak.java) · [Factors & perfect numbers](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch4/FunWithFactors3_Kazmierczak.java) · [Pythagorean triples](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch4/PythagoreanTriple_Kazmierczak.java)<br>
 >
 ><img src="images/java-prime-factorization.png" width="400" alt="Sample output of the prime factorization program"><br>
 
@@ -72,6 +72,13 @@ This repo has the Java assignments and projects I did on my own for AP Computer 
 >[Run demo](https://lukaskazmierczak.github.io/run/emoji-battle.html) · [View code](https://github.com/lukaskazmierczak/Java/blob/main/CodeWizards_Projects/EmojiBattle.java) · No typing needed<br>
 >
 ><img src="images/java-emoji-battle.png" width="400" alt="Sample output of Emoji Battle"><br>
+
+>[**Fraction Class**](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch5/section03/Fraction.java)<br>
+>*AP Computer Science A · Chapter 5 · Nov 2025*<br>
+>I wrote a `Fraction` class with constructors, getters and setters, and methods to add, subtract, multiply, divide, flip a fraction and turn it into a decimal or a mixed number. Answers get reduced to lowest terms. The demo tests it with 3/4 and 1/3.<br>
+>[Run demo](https://lukaskazmierczak.github.io/run/fraction-class.html) · View code for [Fraction class](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch5/section03/Fraction.java) · [Test program](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch5/section03/Fraction_Kazmierczak_Main.java) · No typing needed<br>
+>
+><img src="images/java-fraction.png" width="400" alt="Sample output of the Fraction class"><br>
 
 >[**Spiral Bug (Object-Oriented Movement Algorithm)**](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch13/SpiralBug.java)<br>
 >*AP Computer Science A · Chapter 13 · Mar 2026*<br>
