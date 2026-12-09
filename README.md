@@ -38,7 +38,7 @@ This repository contains a collection of Java programming assignments and projec
 >[**Hailstone Sequence**](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch4/Hailstone_Kazmierczak.java)<br>
 >*AP Computer Science A · Chapter 4 · Oct 2025*<br>
 >Follows the hailstone (Collatz) rule, halving even numbers and tripling odd numbers plus one, until the sequence reaches 1, then reports its length. The Collatz conjecture says every starting number reaches 1 but has never been proven, so the program tests an open question against data. If the starting number is not positive, the program asks again.<br>
->[View code](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch4/Hailstone_Kazmierczak.java) · Type a starting number such as 27, then 1 to show each step or 2 to hide them<br>
+>[Run demo](https://lukaskazmierczak.github.io/run/hailstone.html) · [View code](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch4/Hailstone_Kazmierczak.java) · Type a starting number such as 27, then 1 to show each step or 2 to hide them<br>
 >
 ><img src="images/java-hailstone.png" width="400" alt="Sample output of the hailstone sequence program"><br>
 
