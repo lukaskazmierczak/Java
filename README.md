@@ -88,5 +88,5 @@ AP Computer Science A (2025–2026), Chapters 1–13, from intro exercises to cl
 I wrote everything in Java using IntelliJ IDEA, and the online demos run on OnlineGDB. <br>
 
 
-**December 2026 update** <br>
-In December 2026 I went back through my old coursework, imported the code from my coursework repos into GitHub and cleaned it up. I used an AI assistant to help fix bugs, write these descriptions and set up the run links. The original programs are my own work from the classes listed above.
+**Fall 2026 update** <br>
+In Fall 2026 I went back through my old coursework, imported the code from my coursework repos into GitHub and cleaned it up. I used an AI assistant to help fix bugs, write these descriptions and set up the run links. The original programs are my own work from the classes listed above.
