@@ -120,7 +120,7 @@ class ScoreBoard implements Describable{
     }
 }
 
-public class Main {
+public class EmojiBattle {
     public static void main(String[] args) {
         Wizard wizard = new Wizard(100, 10);
         Demon demon = new Demon(50, 20);
