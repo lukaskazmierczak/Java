@@ -20,21 +20,21 @@ public class Fraction_Kazmierczak_Main {
 
         d = new Fraction(1, 3);
 
-        Fraction sum = a.add(b);
-        Fraction dif = a.subtract(b);
-        Fraction pro = a.multiply(b);
-        Fraction quo = a.divide(b);
+        Fraction sum = c.add(d);
+        Fraction dif = c.subtract(d);
+        Fraction pro = c.multiply(d);
+        Fraction quo = c.divide(d);
 
-        System.out.println("Operators");
+        System.out.println("Now d = 1/3. Operators with c and d");
         System.out.println("sum = " + sum);
         System.out.println("dif = " + dif);
         System.out.println("pro = " + pro);
         System.out.println("quo = " + quo);
 
-        System.out.println("Uniary Operators");
-        System.out.println("a.reciprocal() = " + a.reciprocal());
-        System.out.println("a.asDecimal() = " + a.asDecimal());
-        System.out.println("a.asMixedFraction() = " + a.asMixedFraction());
+        System.out.println("Unary Operators");
+        System.out.println("c.reciprocal() = " + c.reciprocal());
+        System.out.println("c.asDecimal() = " + c.asDecimal());
+        System.out.println("sum.asMixedFraction() = " + sum.asMixedFraction());
 
     }
 }
