@@ -5,7 +5,6 @@
 This is my Java work from AP Computer Science A (2025–2026) and the CodeWizardsHQ classes I took in summer 2025, which is when I started learning Java. The projects below are in the same three groups as on my [portfolio site](https://lukaskazmierczak.github.io), and most of them run in your browser with the Run demo links.
 
 ## Probability & Simulation ##
-*Quantum measurements are random, so I need to be able to simulate randomness and check if the results match what probability predicts.*
 
 >[**Coin Toss & Dice Simulations**](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch6/RollingDice_Kazmierczak.java)<br>
 >*AP Computer Science A · Chapters 5–6 · Nov – Dec 2025*<br>
@@ -15,7 +14,6 @@ This is my Java work from AP Computer Science A (2025–2026) and the CodeWizard
 ><img src="images/java-rolling-dice.png" width="400" alt="Sample output of the dice simulation"><br>
 
 ## Algorithms & Number Theory ##
-*Quantum computers could break a lot of today's encryption. That's why I've been working on algorithms and the number theory that encryption is built on.*
 
 >[**Number Theory (Primes, GCD, Perfect Numbers & Pythagorean Triples)**](https://github.com/lukaskazmierczak/Java/tree/main/src/assignments/ch4)<br>
 >*AP Computer Science A · Chapter 4 · Oct 2025*<br>
@@ -53,7 +51,6 @@ This is my Java work from AP Computer Science A (2025–2026) and the CodeWizard
 ><img src="images/java-flood-fill.png" width="400" alt="Sample output of the recursive flood fill"><br>
 
 ## Coding Foundations ##
-*Research code has to actually work, and it's the basics like planning a program, using classes and testing that make that happen.*
 
 >[**Rock, Paper, Scissors**](https://github.com/lukaskazmierczak/Java/blob/main/CodeWizards_Projects/RockPaperScissors.java)<br>
 >*CodeWizardsHQ · Java I · Jun 2025*<br>
