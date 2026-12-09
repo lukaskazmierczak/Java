@@ -12,6 +12,10 @@ public class Hailstone_Kazmierczak {
     public static void main(String[] args) {
         System.out.println("Starting Number?");
         int num = keyboard.nextInt();
+        while (num < 1) {
+            System.out.println("Please enter a positive whole number.");
+            num = keyboard.nextInt();
+        }
         System.out.println("Show Numbers? (1 = True, 2 = False)");
         int value = keyboard.nextInt();
         boolean show = true;
