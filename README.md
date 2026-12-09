@@ -9,7 +9,7 @@ This repo has the Java assignments and projects I did on my own for AP Computer 
 ▶ A lot of these programs run right in your browser. Look for the **Run demo** links below, or check out my [portfolio site](https://lukaskazmierczak.github.io).
 
 ## Probability & Simulation ##
-*Quantum measurements are random so I need to be able to simulate randomness and check if the results match what probability predicts.*
+*Quantum measurements are random, so I need to be able to simulate randomness and check if the results match what probability predicts.*
 
 >[**Coin Toss & Dice Simulations**](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch6/RollingDice_Kazmierczak.java)<br>
 >*AP Computer Science A · Chapters 5–6 · Nov – Dec 2025*<br>
@@ -19,7 +19,7 @@ This repo has the Java assignments and projects I did on my own for AP Computer 
 ><img src="images/java-rolling-dice.png" width="400" alt="Sample output of the dice simulation"><br>
 
 ## Algorithms & Number Theory ##
-*Quantum computers could break a lot of todays encryption. That's why I've been working on algorithms and the number theory that encryption is built on.*
+*Quantum computers could break a lot of today's encryption. That's why I've been working on algorithms and the number theory that encryption is built on.*
 
 >[**Prime Factorization & GCD**](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch4/PrimeFactorization_Kazmierczak.java)<br>
 >*AP Computer Science A · Chapter 4 · Oct 2025*<br>
@@ -57,7 +57,7 @@ This repo has the Java assignments and projects I did on my own for AP Computer 
 ><img src="images/java-flood-fill.png" width="400" alt="Sample output of the recursive flood fill"><br>
 
 ## General Programming Foundations ##
-*Research code has to actually work, and its the basics like planning a program, using classes and testing that make that happen.*
+*Research code has to actually work, and it's the basics like planning a program, using classes and testing that make that happen.*
 
 >[**Rock, Paper, Scissors (Best-of-5 Simulation)**](https://github.com/lukaskazmierczak/Java/blob/main/CodeWizards_Projects/RockPaperScissors.java)<br>
 >*CodeWizardsHQ · Java I · Jun 2025*<br>
