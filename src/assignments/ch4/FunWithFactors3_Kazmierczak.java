@@ -3,7 +3,6 @@ package assignments.ch4;
 import java.util.Scanner;
 
 /*  ANSWER QUESTION HERE
-THIS ONE I HATED IT
  */
 public class FunWithFactors3_Kazmierczak {
 
@@ -21,7 +20,6 @@ public class FunWithFactors3_Kazmierczak {
                 if(i % j == 0) {
                     sum += i;
                     perfectSum += j;
-                    System.out.println(i + " " + j + " " + perfectSum);
                 }
             }
             if(i == sum){
