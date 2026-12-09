@@ -13,17 +13,10 @@ This repository contains a collection of Java programming assignments and projec
 
 >[**Coin Toss & Dice Simulations**](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch6/RollingDice_Kazmierczak.java)<br>
 >*AP Computer Science A · Chapters 5–6 · Nov – Dec 2025*<br>
->Simulates coin flips and dice rolls with random numbers and tallies the outcomes, showing classical randomness and how probability distributions take shape over many trials.<br>
->[Run demo](https://lukaskazmierczak.github.io/run/coin-toss-dice.html) · View code: [Dice](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch6/RollingDice_Kazmierczak.java) · [Coin toss](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch5/section01/coinTossSimulator)<br>
+>Three short simulations of classical randomness: rolling dice and tallying every total, flipping a coin and counting heads and tails, and rolling a `Die` object until it lands on 2 three times in a row. Together they show how probability distributions take shape over many trials, and how long a rare streak can take to appear.<br>
+>[Run demo](https://lukaskazmierczak.github.io/run/coin-toss-dice.html) · View code: [Dice](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch6/RollingDice_Kazmierczak.java) · [Coin toss](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch5/section01/coinTossSimulator) · [Die simulator](https://github.com/lukaskazmierczak/Java/tree/main/src/assignments/ch5/section01/dieSimulator)<br>
 >
 ><img src="images/java-rolling-dice.png" width="400" alt="Sample output of the dice simulation"><br>
-
->[**Die Simulator**](https://github.com/lukaskazmierczak/Java/tree/main/src/assignments/ch5/section01/dieSimulator)<br>
->*AP Computer Science A · Chapter 5 · Nov 2025*<br>
->A `Die` class with any number of sides rolls until it lands on 2 three times in a row, then reports the total rolls and how many 2s came up, which can be compared with the one-in-six expected from a fair die. Demonstrates classes, constructors, random numbers, and loop conditions.<br>
->[Run demo](https://lukaskazmierczak.github.io/run/die-simulator.html) · View code: [Die class](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch5/section01/dieSimulator/Die.java) · [Simulation](https://github.com/lukaskazmierczak/Java/blob/main/src/assignments/ch5/section01/dieSimulator/Die_Main1.java) · No typing needed<br>
->
-><img src="images/java-die-simulator.png" width="400" alt="Sample output of the die simulator"><br>
 
 ## Algorithms & Number Theory ##
 *Reasoning about step-by-step procedures, their efficiency, and mathematical structure, including the number theory behind classical encryption that quantum key distribution is designed to strengthen.*
