@@ -1,6 +1,5 @@
 package assignments.ch5.section03;
 
-import javax.crypto.spec.PSource;
 
 /*  ANSWER QUESTION HERE
 you could add another method that would check if the fraction was greater than or less than 1
@@ -88,6 +87,12 @@ class Fraction {
      */
     public Fraction multiply(Fraction other) {
         Fraction mult = new Fraction((Num * other.getNum()),(Denom * other.getDenom()));
+        for(int i = mult.Denom; i > 0; i--){
+            if((double)mult.Num%i==0 && (double)mult.Denom%i==0){
+                mult.Num /= i;
+                mult.Denom /= i;
+            }
+        }
         return mult;
     }
 
@@ -108,7 +113,7 @@ class Fraction {
                 div.Denom /= i;
             }
         }
-        return div;// You will need to change this.  It currently is setup simply so the program compiles.
+        return div;
     }
 
     /**
@@ -173,7 +178,7 @@ class Fraction {
      * @return
      */
     public double asDecimal() {
-        return Num/Denom; // You will need to change this.  It currently is setup simply so the program compiles.
+        return (double) Num / Denom;
     }
 
     /**
@@ -193,7 +198,7 @@ class Fraction {
             return num + "/" + Denom;
         }
         else if(num == 0){
-            return whole + " ";
+            return "" + whole;
         }
         else{
             return whole + " " + num + "/" + Denom;
@@ -221,15 +226,6 @@ class Fraction {
         } while(rem != 0);
         return gcf;
     }
-    private int getGCD(int a, int b){
-        int gcd = 1;
-        for(int i = 0;i < a; i++){
-            if((double)a % i == 0 && (double)b % i == 0){
-                gcd = i;
-            }
-        }
-        return 0;
-    }
 
     /**
      * A string representation of this Fraction
@@ -240,6 +236,6 @@ class Fraction {
      */
     @Override
     public String toString() {
-        return Num + "/" + Denom; // You will need to change this.  It currently is setup simply so the program compiles.
+        return Num + "/" + Denom;
     }
 }
