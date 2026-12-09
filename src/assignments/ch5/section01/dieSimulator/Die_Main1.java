@@ -24,7 +24,7 @@ public class Die_Main1 {
 
             // Check to see if the result is a two
             if (numberCube.getValue() == 2) {
-                totalTwos += 2;
+                totalTwos += 1;
 
                 twosInARow += 1;
             } else {
